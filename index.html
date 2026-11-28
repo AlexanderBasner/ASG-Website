@@ -11,14 +11,35 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="script.js" defer></script>
+
+    <style>
+        /* Bilder in den Dienstleistungskarten */
+        .service-card { overflow: hidden; }
+        .service-image {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            margin: 0 0 1.25rem;
+            border-radius: 2px;
+        }
+        @media (max-width: 600px) {
+            .service-image { aspect-ratio: 4 / 3; }
+        }
+    </style>
+
 </head>
 
 <body>
 
     <!-- HEADER -->
     <header class="header">
-        <a href="#start" class="logo">
-            <img src="logo-weiss.jpg" alt="ASG Sicherheit & Service">
+        <a href="#start" class="logo logo-container">
+            <img src="logo-weiss.jpg" alt="ASG Logo">
+            <span class="logo-text">
+                <span>ASG</span>
+                <span>Sicherheit &amp; Services</span>
+            </span>
         </a>
 
         <nav class="desktop-nav" aria-label="Hauptnavigation">
@@ -104,7 +125,7 @@
 
             <p data-i18n="intro_text">
                 Die ASG Sicherheit &amp; Service UG (haftungsbeschränkt) ist ein in Dortmund ansässiges Sicherheitsunternehmen.
-                Seit dem 01.07.2026 bieten wir Sicherheitsdienstleistungen für Unternehmen, Veranstaltungen und unterschiedliche Einsatzbereiche an.
+                Wir bieten Sicherheitsdienstleistungen für Unternehmen, Veranstaltungen und unterschiedliche Einsatzbereiche an.
                 Unser Anspruch ist es, Menschen, Gebäude und Eigentum zuverlässig zu schützen und unseren Kunden einen professionellen Sicherheitsservice zu bieten.
             </p>
 
@@ -126,14 +147,6 @@
             </h2>
 
             <div class="facts-grid">
-                <div class="fact-card">
-                    <span class="fact-number">§ 34a</span>
-                    <h3 data-i18n="company_permit">Gewerbeerlaubnis</h3>
-                    <p data-i18n="company_permit_text">
-                        Behördliche Erlaubnis zur gewerbsmäßigen Bewachung von Leben und Eigentum fremder Personen.
-                    </p>
-                </div>
-
                 <div class="fact-card">
                     <span class="fact-number">DE</span>
                     <h3 data-i18n="company_area">Bundesweites Einsatzgebiet</h3>
@@ -178,6 +191,7 @@
 
                 <article class="service-card">
                     <div class="service-number">01</div>
+                    <img class="service-image" src="Objektschutz.png" alt="Objektschutz – ASG Sicherheitsmitarbeiter schützt ein Gebäude" loading="lazy">
                     <div class="service-icon">▣</div>
                     <h3 data-i18n="service1_title">Objektschutz</h3>
                     <p data-i18n="service1_text">
@@ -188,6 +202,7 @@
 
                 <article class="service-card">
                     <div class="service-number">02</div>
+                    <img class="service-image" src="Veranstaltungsschutz.png" alt="ASG Veranstaltungsschutz bei einer Veranstaltung" loading="lazy">
                     <div class="service-icon">◇</div>
                     <h3 data-i18n="service2_title">Veranstaltungsschutz</h3>
                     <p data-i18n="service2_text">
@@ -198,6 +213,7 @@
 
                 <article class="service-card">
                     <div class="service-number">03</div>
+                    <img class="service-image" src="Empfangs- & Pfortendienst.png" alt="ASG Mitarbeiter am Empfangs- und Pfortendienst" loading="lazy">
                     <div class="service-icon">▤</div>
                     <h3 data-i18n="service3_title">Empfangs- &amp; Pfortendienste</h3>
                     <p data-i18n="service3_text">
@@ -208,6 +224,7 @@
 
                 <article class="service-card">
                     <div class="service-number">04</div>
+                    <img class="service-image" src="Revier- & Streifendienst.png" alt="ASG Revier- und Streifendienst mit Sicherheitsfahrzeug" loading="lazy">
                     <div class="service-icon">◷</div>
                     <h3 data-i18n="service4_title">Revier- &amp; Streifendienst</h3>
                     <p data-i18n="service4_text">
@@ -218,6 +235,7 @@
 
                 <article class="service-card">
                     <div class="service-number">05</div>
+                    <img class="service-image" src="Brandwachen.png" alt="ASG Brandwache vor einem brandgeschädigten Gebäude" loading="lazy">
                     <div class="service-icon">♨</div>
                     <h3 data-i18n="service5_title">Brandwachen</h3>
                     <p data-i18n="service5_text">
@@ -228,6 +246,7 @@
 
                 <article class="service-card">
                     <div class="service-number">06</div>
+                    <img class="service-image" src="Zutritts- & Zugangskontrollen.png" alt="ASG Mitarbeiter bei einer Zutrittskontrolle" loading="lazy">
                     <div class="service-icon">⌑</div>
                     <h3 data-i18n="service6_title">Zutritts- &amp; Zugangskontrollen</h3>
                     <p data-i18n="service6_text">
@@ -238,6 +257,7 @@
 
                 <article class="service-card">
                     <div class="service-number">07</div>
+                    <img class="service-image" src="Schließ- Öffnungsdienste.png" alt="ASG Mitarbeiter beim Schließ- und Öffnungsdienst" loading="lazy">
                     <div class="service-icon">⌕</div>
                     <h3 data-i18n="service7_title">Schließ- &amp; Öffnungsdienste</h3>
                     <p data-i18n="service7_text">
@@ -248,6 +268,7 @@
 
                 <article class="service-card">
                     <div class="service-number">08</div>
+                    <img class="service-image" src="Kaufhaus- & Einzelhandelsdetektive.png" alt="Einzelhandelsdetektiv bei diskreter Beobachtung im Geschäft" loading="lazy">
                     <div class="service-icon">◎</div>
                     <h3 data-i18n="service8_title">Kaufhaus- &amp; Einzelhandelsdetektive</h3>
                     <p data-i18n="service8_text">
@@ -258,6 +279,7 @@
 
                 <article class="service-card">
                     <div class="service-number">09</div>
+                    <img class="service-image" src="Parkplatz- & Geländebewachung.png" alt="ASG Mitarbeiter an einem Schranken-Kontrollposten" loading="lazy">
                     <div class="service-icon">⌖</div>
                     <h3 data-i18n="service9_title">Parkplatz- &amp; Geländebewachung</h3>
                     <p data-i18n="service9_text">

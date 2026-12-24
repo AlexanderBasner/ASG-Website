@@ -47,7 +47,7 @@ button, input, textarea {
 .header {
     height: 90px;
     padding: 0 7%;
-    background: var(--black);
+    background-color: #ffffff;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -56,10 +56,30 @@ button, input, textarea {
     z-index: 1000;
 }
 
-.logo img {
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container img {
     width: 105px;
     height: 72px;
     object-fit: contain;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    color: #000000;
+    line-height: 1.1;
+}
+
+.logo-text span:last-child {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
 }
 
 .desktop-nav {
@@ -70,14 +90,14 @@ button, input, textarea {
 }
 
 .desktop-nav a {
-    color: var(--white);
+    color: #000000;
     font-size: 13px;
     font-weight: 600;
     transition: .3s;
 }
 
 .desktop-nav a:hover {
-    color: #aaaaaa;
+    color: #555555;
 }
 
 .header-actions {
@@ -96,7 +116,7 @@ button, input, textarea {
 .lang-btn {
     background: transparent;
     border: none;
-    color: #888888;
+    color: #555555;
     font-family: var(--font);
     font-size: 12px;
     font-weight: 700;
@@ -106,11 +126,11 @@ button, input, textarea {
 }
 
 .lang-btn:hover {
-    color: white;
+    color: #000000;
 }
 
 .lang-btn.active {
-    color: white;
+    color: #000000;
 }
 
 .language-divider {
@@ -136,7 +156,7 @@ button, input, textarea {
 .menu-toggle span {
     width: 28px;
     height: 2px;
-    background: white;
+    background: #000000;
     transition: .3s;
 }
 
@@ -726,8 +746,16 @@ button, input, textarea {
         padding: 0 6%;
     }
 
+    .logo-container {
+        gap: 8px;
+    }
+
     .header-actions {
         gap: 17px;
+    }
+
+    .language-switch {
+        display: none;
     }
 
     .lang-btn {
@@ -738,9 +766,14 @@ button, input, textarea {
         width: 32px;
     }
 
-    .logo img {
+    .logo-container img {
         width: 90px;
         height: 65px;
+    }
+
+    .logo-text span:last-child {
+        font-size: 9px;
+        letter-spacing: 1px;
     }
 
     .mobile-menu {
